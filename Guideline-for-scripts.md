@@ -10,6 +10,7 @@ Guideline for scripts in *Linux-shell-base*.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
+* may provide small supplementary features.
 
 #### A comment ...
 
@@ -30,7 +31,7 @@ A script is documented in the following format:
     # 
     # Description
     # 
-    # Additional features
+    # Supplementary features
     # 
     # Usage:
     #   script_name usage
