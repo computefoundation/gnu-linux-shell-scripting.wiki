@@ -68,7 +68,7 @@ one-liner
 
 ---
 
-All other code style rules are up to the user. Contributions will be reviewed.
+*All other code style rules are up to the contributor. They are reviewed however.*
 
 
 
