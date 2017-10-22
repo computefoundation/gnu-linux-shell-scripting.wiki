@@ -1,8 +1,8 @@
-Guideline for scripts in *Linux-shell-base*.
+Guideline for scripts in Linux-shell-base.
 
-1. [General][general]  
-2. [Format][format]  
-3. [Code style][code-style]
+1. [General](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#general)  
+2. [Format](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#format)  
+3. [Code style](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#code-style)
 
 # General
 
@@ -186,8 +186,6 @@ Code is sectioned using a comment block in the following format:
 
 ##### Lines and indentation
 
-* Spaces are used for all whitespace (tabs are allowed for Bash [Here documents](https://bash.cyberciti.biz/guide/Here_documents) only).
-* An indent is 2 spaces.
 * A line is a maximum width of 80 characters.
 * A line is continued on the next line only with the last (space separated) word that exceeds the 80 character limit.
 * A continued line is indented 4 spaces from its beginning column.
@@ -197,26 +195,17 @@ Code is sectioned using a comment block in the following format:
 * A variable name uses abbreviated words except when it makes sense to use full words *(e.g. `currDirPath`, `windTtl`, `archvFrmt`, not `currentDirectoryPath`, `windowTitle`, `archiveFormat`)*. One should, however, always be at least 4 characters long when possible.
 * A constant variable is all uppercase letters.
 
-##### Strings
-
-* Single quotes are used when possible.
-
 ## Bash
 
 ##### Variables
 
-* A variable is called with brackets *(e.g. `${var}`, not `$var`)*; this is optional for bash default non-argument variables *(e.g. `$#`, `$?` and `$!`)*.
 * A non-global variable inside a function is declared local.
-* A variable in an arithmetic expression is called without brackets *(e.g. `$((numEntries - count))`, not `$((${numEntries} - ${count}))`)*.
-* An argument variable *(e.g. `${1}`)* is used directly rather than being assigned to a new variable when possible.
+* An argument variable is called with brackets *(e.g. `${var}`, not `$var`)*.
+* A user-defined variable is called with brackets *(e.g. `${var}`, not `$var`)*.
 
 ##### Functions
 
 * A function name uses camel casing.
-
-##### Conditionals
-
-* A single bracket conditional is used when possible.
 
 ##### Output and redirection
 
@@ -224,30 +213,8 @@ Code is sectioned using a comment block in the following format:
 
 ##### Other
 
-* A parameter expansion or command substitution is quoted unless otherwise required.
-* A case block is used when matching 3 or more values.
 * A non-zero exit code is returned when exiting due to an error.
-
-## Perl
-
-##### Variables
-
-* A variable does not use brackets *(e.g. `$var`, not `${var}`)* except when it makes sense to *(e.g. in regular expressions and large scopes)*.
-
-##### Strings
-
-* A string value containing variables uses double quotes around the constant strings and variables.
-
-##### Other
-
-* Parentheses are used when calling non-standard functions.
 
 ---
 
-*All other code style rules are up to the contributor. They are reviewed however.*
-
-
-
-[general]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-Scripts#general
-[format]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-Scripts#format
-[code-style]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-Scripts#code-style
+*All other code style rules are up to the contributor.*

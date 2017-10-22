@@ -1,8 +1,8 @@
-Guideline for one-liners in *Linux-shell-base*.
+Guideline for one-liners in Linux-shell-base.
 
-1. [General][general]  
-2. [Format][format]  
-3. [Code style][code-style]
+1. [General](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#general)  
+2. [Format](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#format)  
+3. [Code style](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#code-style)
 
 # General
 
@@ -38,40 +38,10 @@ one-liner
 
 ## General
 
-##### Lines and indentation
-
-* Spaces are used for all whitspace.
-
 ##### Variables
 
 * A variable name uses acronyms whenever possible.
 
-##### Strings
-
-* Single quotes are used when possible.
-
-## Bash
-
-##### Variables
-
-* A non-global variable inside a function is declared local.
-* A variable in an arithmetic expression is called without brackets *(e.g. `$((numEntries - count))`, not `$((${numEntries} - ${count}))`)*.
-* An argument variable *(e.g. `${1}`)* is used directly rather than being assigned to a new variable when possible.
-
-##### Conditionals
-
-* A single bracket conditional is used when possible.
-
-##### Other
-
-* A parameter expansion or command substitution is quoted unless otherwise required.
-
 ---
 
-*All other code style rules are up to the contributor. They are reviewed however.*
-
-
-
-[general]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-One-Liners#general
-[format]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-One-Liners#format
-[code-style]: https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-One-Liners#code-style
+*All other code style rules are up to the contributor.*

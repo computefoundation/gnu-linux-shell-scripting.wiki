@@ -1,4 +1,4 @@
-General notes for *Linux-shell-base*.
+General notes for Linux-shell-base.
 
 # Solutions
 

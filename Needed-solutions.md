@@ -1,5 +1,5 @@
 
-This is a list of needed solutions for *Linux-shell-base*.
+This is a list of needed solutions for Linux-shell-base.
 
 # Scripts
 
@@ -9,12 +9,12 @@ This is a list of needed solutions for *Linux-shell-base*.
 
 * Find a matching directory recursively and move all files in it matching a given name to another directory. The file and old directory names must allow regex.
 
-  Example usage:  
+  Usage:  
   &emsp;`mvfiles <file name> <old directory> <new directory>`
 
 * Move all recursively found files matching a given name to another directory. The file name must allow regex.
 
-  Example usage:  
+  Usage:  
   &emsp;`mvfilesrec <file name> <new directory>`
 
 *Note: These solutions do not have to support file names with spaces.*
