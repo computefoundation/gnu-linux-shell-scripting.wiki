@@ -178,7 +178,7 @@ Code is sectioned using a comment block in the following format:
 
 ---
 
-*For examples, see [newterm](https://github.com/linux-shell-base/linux-shell-base/blob/master/bin/utilities/general/newterm) and [returnfileforcmd](https://github.com/linux-shell-base/linux-shell-base/blob/master/bin/modules/file/returnfileforcmd)*
+*For examples, see [newterm](https://github.com/linux-shell-base/linux-shell-base/blob/master/scripts/utilities-primary/general_program_management/newterm) and [returnfilesforcmd](https://github.com/linux-shell-base/linux-shell-base/blob/master/scripts/utilities-modules/general_program_management/returnfilesforcmd)*
 
 # Code style
 

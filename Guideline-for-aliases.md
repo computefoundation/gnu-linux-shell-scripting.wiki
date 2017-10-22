@@ -45,7 +45,7 @@ name() { function start...                                ...function end; }    
 
 ---
 
-*For an example, see [aliases-main.bash](https://github.com/linux-shell-base/linux-shell-base/blob/master/aliases/aliases-main.bash).*
+*For an example, see [aliases-linux-output_only-multi-value.bash](https://github.com/linux-shell-base/linux-shell-base/blob/master/aliases/aliases-linux-output_only-multi-value.bash).*
 
 # Code style
 
