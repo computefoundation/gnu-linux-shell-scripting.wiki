@@ -10,6 +10,11 @@ As one core characteristic of Linux-shell-base is reusability, each solution adh
 * Include a source if exists
 * Do not depend on another solution
 
+In adherence to the principle of simplicity, solutions also adhere to the following rules:
+
+* A solution cannot alter any system files.
+* A solution can output only either files and/or directories to "${HOME}/.linux-shell-base/" or files to "${HOME}/".
+
 # Code style
 
 ## General
