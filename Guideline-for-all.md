@@ -7,13 +7,18 @@ As one core characteristic of Linux-shell-base is reusability, each solution adh
 * Use a standard approach
 * Provide documentation
 * Do not contain deprecated or old-styled code
+* Use portable syntax when possible (some current solutions still have to be updated)
 * Include a source if exists
 * Do not depend on another solution
 
-In adherence to the principle of simplicity, solutions also adhere to the following rules:
+In adherence to the principle of simplicity, all solutions also adhere to the following rules:
 
-* A solution cannot alter any system files.
-* A solution can output only either files and/or directories to "${HOME}/.linux-shell-base/" or files to "${HOME}/".
+* Do not alter any system files.
+* Output only either files and/or directories to "${HOME}/.linux-shell-base/" or files to "${HOME}/".
+
+Finally, all solutions adhere to these other rules:
+
+* Use the ".bash" extension for non-executable scripts.
 
 # Code style
 
