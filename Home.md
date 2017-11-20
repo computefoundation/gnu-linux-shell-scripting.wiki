@@ -5,7 +5,7 @@ See [Theory](https://github.com/linux-shell-base/linux-shell-base/wiki/Theory) t
 
 Here is a list of currently [needed solutions](https://github.com/linux-shell-base/linux-shell-base/wiki/Needed-solutions).
 
-Here are the guidelines for solutions:
+Here are the guidelines for all solutions based on type:
 
 * [All](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-all)
 * [Scripts](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts)
