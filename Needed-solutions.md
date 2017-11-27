@@ -7,15 +7,15 @@ This is a list of needed solutions for Linux-shell-base.
 
 ### File management
 
-* Find a matching directory recursively and move all files in it matching a given name to another directory. The file and old directory names must allow regex.
+* Find all exectuable files and print their parent directories.
 
   Usage:  
-  &emsp;`mvfiles <file name> <old directory> <new directory>`
+  &emsp;`ffepd <directory>`
 
 * Move all recursively found files matching a given name to another directory. The file name must allow regex.
 
   Usage:  
-  &emsp;`mvfilesrec <file name> <new directory>`
+  &emsp;`ffmv <file name> <new directory>`
 
 *Note: These solutions do not have to support file names with spaces.*
 
