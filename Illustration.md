@@ -7,5 +7,5 @@ The following illustration shows the architecture-specificity of software of sec
 <br><br>
 
 <div align='center'>
-  <img src='https://raw.githubusercontent.com/unix-foundation/shell/images/illustration__architecture-specificity-diagram.png' width='100%'>
+  <img src='https://raw.githubusercontent.com/unixfoundation/shell/images/illustration__architecture-specificity-diagram.png' width='100%'>
 </div>

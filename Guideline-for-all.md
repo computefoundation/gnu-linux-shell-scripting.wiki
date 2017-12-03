@@ -1,8 +1,8 @@
-Guideline for all solutions in Linux-shell-base.
+Guideline for all solutions in Shell.
 
 # General
 
-As one core characteristic of Linux-shell-base is reusability, each solution adheres to the following rules:
+As one core characteristic of Shell is reusability, each solution adheres to the following rules:
 
 * Use a standard approach
 * Provide documentation
@@ -14,7 +14,8 @@ As one core characteristic of Linux-shell-base is reusability, each solution adh
 In adherence to the principle of simplicity, all solutions also adhere to the following rules:
 
 * Do not alter any system files.
-* Output only either files and/or directories to "${HOME}/.linux-shell-base/" or files to "${HOME}/".
+* Output data only to  
+  ${HOME}/.unixfoundation/shell[--packaged-utilities]/<solution_name[-additional_part]>/
 
 Finally, all solutions adhere to these other rules:
 

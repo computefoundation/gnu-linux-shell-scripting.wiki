@@ -1,8 +1,8 @@
-Guideline for aliases and short-functions in Linux-shell-base.
+Guideline for aliases and short-functions in Shell.
 
-1. [General](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-aliases#general)  
-2. [Format](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-aliases#format)  
-3. [Code style](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-aliases#code-style)
+1. [General](https://github.com/unixfoundation/shell/wiki/Guideline-for-aliases#general)  
+2. [Format](https://github.com/unixfoundation/shell/wiki/Guideline-for-aliases#format)  
+3. [Code style](https://github.com/unixfoundation/shell/wiki/Guideline-for-aliases#code-style)
 
 # General
 
@@ -49,7 +49,7 @@ f2Name() { f2 line 1 start...                                 ...f2 line 1 end \
 
 ---
 
-*For an example, see [aliases-linux-output_only-single-value.bash](https://github.com/linux-shell-base/linux-shell-base/blob/master/aliases/aliases-linux-output_only-single-value.bash).*
+*For an example, see [aliases-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/aliases/aliases-linux-output_only-single-value.bash).*
 
 # Code style
 

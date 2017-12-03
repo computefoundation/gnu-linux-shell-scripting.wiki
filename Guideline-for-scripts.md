@@ -1,8 +1,8 @@
-Guideline for scripts in Linux-shell-base.
+Guideline for scripts in Shell.
 
-1. [General](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#general)  
-2. [Format](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#format)  
-3. [Code style](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-scripts#code-style)
+1. [General](https://github.com/unixfoundation/shell/wiki/Guideline-for-scripts#general)  
+2. [Format](https://github.com/unixfoundation/shell/wiki/Guideline-for-scripts#format)  
+3. [Code style](https://github.com/unixfoundation/shell/wiki/Guideline-for-scripts#code-style)
 
 # General
 
@@ -178,7 +178,7 @@ Code is sectioned using a comment block in the following format:
 
 ---
 
-*For examples, see [newterm](https://github.com/linux-shell-base/linux-shell-base/blob/master/scripts/utilities-primary/general_program_management/newterm) and [returnfilesforcmd](https://github.com/linux-shell-base/linux-shell-base/blob/master/scripts/utilities-modules/general_program_management/returnfilesforcmd)*
+*For examples, see [newterm](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-primary/general_program_management/newterm) and [returnfilesforcmd](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-modules/general_program_management/returnfilesforcmd)*
 
 # Code style
 

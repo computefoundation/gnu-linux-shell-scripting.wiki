@@ -1,8 +1,8 @@
-Guideline for one-liners in Linux-shell-base.
+Guideline for one-liners in Shell.
 
-1. [General](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#general)  
-2. [Format](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#format)  
-3. [Code style](https://github.com/linux-shell-base/linux-shell-base/wiki/Guideline-for-one_liners#code-style)
+1. [General](https://github.com/unixfoundation/shell/wiki/Guideline-for-one_liners#general)  
+2. [Format](https://github.com/unixfoundation/shell/wiki/Guideline-for-one_liners#format)  
+3. [Code style](https://github.com/unixfoundation/shell/wiki/Guideline-for-one_liners#code-style)
 
 # General
 
@@ -32,7 +32,7 @@ one-liner
 
 ---
 
-*For an example, see [one-liners-linux-output_only-single-value.bash](https://github.com/linux-shell-base/linux-shell-base/blob/master/one-liners/one-liners-linux-output_only-single-value.bash).*
+*For an example, see [one-liners-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/one-liners/one-liners-linux-output_only-single-value.bash).*
 
 # Code style
 

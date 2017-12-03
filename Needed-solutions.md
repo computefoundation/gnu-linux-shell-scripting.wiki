@@ -1,5 +1,5 @@
 
-This is a list of needed solutions for Linux-shell-base.
+This is a list of needed solutions for Shell.
 
 # Scripts
 
