@@ -7,11 +7,6 @@ This is a list of needed solutions for Shell.
 
 ### File management
 
-* Find all exectuable files and print their parent directories.
-
-  Usage:  
-  &emsp;`ffepd <directory>`
-
 * Move all recursively found files matching a given name to another directory. The file name must allow regex.
 
   Usage:  
@@ -19,10 +14,10 @@ This is a list of needed solutions for Shell.
 
 *Note: These solutions do not have to support file names with spaces.*
 
-# Functions
+# Functions scripts
 
 ## Applications
 
 ### Databases
 
-* Generic application server management functions for the WildFly application server (e.g. deploying/undeploying, listing and clearing application files)
+* Application server management functions for the WildFly application server (e.g. deploying/undeploying, listing and clearing application files)
