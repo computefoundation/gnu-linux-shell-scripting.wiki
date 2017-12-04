@@ -32,7 +32,7 @@ one-liner
 
 ---
 
-*For an example, see [one-liners-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/one-liners/one-liners-linux-output_only-single-value.bash).*
+*For an example, see [one-liners-gnu-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/one-liners/one-liners-gnu-linux-output_only-single-value.bash).*
 
 # Code style
 

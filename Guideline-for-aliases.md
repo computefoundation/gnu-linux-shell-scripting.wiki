@@ -49,7 +49,7 @@ f2Name() { f2 line 1 start...                                 ...f2 line 1 end \
 
 ---
 
-*For an example, see [aliases-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/aliases/aliases-linux-output_only-single-value.bash).*
+*For an example, see [aliases-gnu-linux-output_only-single-value.bash](https://github.com/unixfoundation/shell/blob/master/aliases/aliases-gnu-linux-output_only-single-value.bash).*
 
 # Code style
 

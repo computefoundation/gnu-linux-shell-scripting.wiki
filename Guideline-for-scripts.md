@@ -178,7 +178,7 @@ Code is sectioned using a comment block in the following format:
 
 ---
 
-*For examples, see [newterm](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-primary/general_program_management/newterm) and [returnfilesforcmd](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-modules/general_program_management/returnfilesforcmd)*
+*For examples, see [newterm](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-main/general_program_management/newterm) and [returnfileforcmd](https://github.com/unixfoundation/shell/blob/master/scripts/utilities-modules/general_program_management/returnfileforcmd)*
 
 # Code style
 
