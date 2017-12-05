@@ -17,6 +17,8 @@ One-liner files are created in the following format:
 *(Note: Any section in addition to Description is included if necessary)*
 
 ```bash
+# ======= #.  SECTION NAME =====================================
+
 # Description
 one-liner
 
@@ -28,7 +30,7 @@ one-liner
 one-liner
 ```
 
-* Any other documentation section is included if necessary.
+* Any documentation section other than Description is included if necessary.
 
 ---
 
