@@ -4,18 +4,18 @@ Guideline for all solutions in Shell.
 
 As one core characteristic of Shell is reusability, each solution adheres to the following rules:
 
-* Use a standard approach
-* Provide documentation
-* Do not contain deprecated or old-styled code
-* Use portable syntax when possible (some current solutions still have to be updated)
-* Include a source if exists
-* Do not depend on another solution
+* Use a standard approach.
+* Provide documentation.
+* Do not contain deprecated or old-styled code.
+* Use portable syntax when possible *(some current solutions still have to be updated)*.
+* Include a source if exists.
+* Do not depend on another solution.
 
 In adherence to the principle of simplicity, all solutions also adhere to the following rules:
 
 * Do not alter any system files.
 * Output data only to  
-  ${HOME}/.unixfoundation/shell[--packaged-utilities]/<solution_name[-additional_part]>/
+  ${HOME}/.unixfoundation/shell[--packaged-utilities]/<solution_name[-additional_part]>/.
 
 Finally, all solutions adhere to these other rules:
 

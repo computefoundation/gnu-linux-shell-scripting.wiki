@@ -10,7 +10,8 @@ Guideline for scripts in Shell.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide small supplementary features.
+* may provide a small supplementary feature.
+* uses a generic name.
 
 #### A comment ...
 
@@ -31,7 +32,7 @@ A script is documented in the following format:
     # 
     # Description
     # 
-    # Supplementary features
+    # Supplementary feature
     # 
     # Usage:
     #   script_name usage
