@@ -10,7 +10,7 @@ Guideline for scripts in Shell.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplementary feature.
+* may provide a small supplementary feature *(example: [getmobiletappos](https://github.com/unixfoundation/shell/blob/master/scripts/mobile-android/monitoring/getmobiletappos))*.
 * uses a generic name.
 
 #### A comment ...
