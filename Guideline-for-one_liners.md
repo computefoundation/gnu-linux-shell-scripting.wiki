@@ -26,9 +26,18 @@ one-liner
 one-liner
 
 # Description
-# Note: Note
+# Note: Note line 1
+#   Note line 2
+#   ...
 one-liner
 ```
+
+## Documentation lines
+
+* The maximum length for a documentation line is 120 characters.
+* A documentation section continued on another line is indented 2 spaces.
+
+## Other
 
 * Any documentation section other than Description is included if necessary.
 
