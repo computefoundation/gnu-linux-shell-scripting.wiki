@@ -17,10 +17,6 @@ In adherence to the principle of simplicity, all solutions also adhere to the fo
 * Output data only to  
   ${HOME}/.unixfoundation/shell[--packaged-utilities]/<solution_name[-additional_part]>/.
 
-Finally, all solutions adhere to these other rules:
-
-* Use the ".bash" extension for non-executable scripts.
-
 # Code style
 
 ## General
