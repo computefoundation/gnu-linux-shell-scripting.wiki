@@ -10,7 +10,7 @@ Guideline for scripts in Shell.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplementary feature *(example: [getmobiletappos](https://github.com/unixfoundation/shell/blob/master/scripts/mobile-android/monitoring/getmobiletappos))*.
+* may provide a small supplementary feature *(example: [getmobilescreentappos](https://github.com/unixfoundation/shell/blob/master/scripts/mobile--android/hardware_management/getmobilescreentappos))*.
 * uses a generic name.
 
 #### A comment ...
@@ -81,7 +81,7 @@ A script is documented in the following format:
     #   ...
     # 
 
-* Any other section not listed here is included when necessary.
+* Any documentation section not shown is included if necessary.
 * If a script provides help documentation, information in it is not duplicated in the script's documentation *(with the exception of the description)*.
 
 ## Primary global statements and configuration variables
@@ -187,8 +187,8 @@ Code is sectioned using a comment block in the following format:
 
 ##### Lines and indentation
 
-* A line is a maximum width of 80 characters.
-* A line is continued on the next line only with the last (space separated) word that exceeds the 80 character limit.
+* A line is a maximum length of 80 characters.
+* A line is continued on the next line only with the last space-separated word that exceeds the 80 character limit.
 * A continued line is indented 4 spaces from its beginning column.
 
 ##### Variables
