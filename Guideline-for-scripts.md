@@ -10,7 +10,7 @@ Guideline for scripts in Shell.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplementary feature *(example: [getmobilescreentappos](https://github.com/unixfoundation/shell/blob/master/scripts/mobile--android/hardware_management/getmobilescreentappos))*.
+* may provide a small additional feature *(example: [getmobilescreentappos](https://github.com/unixfoundation/shell/blob/master/scripts/mobile--android/hardware_management/getmobilescreentappos))*.
 * uses a generic name.
 
 #### A comment ...
@@ -26,16 +26,21 @@ Guideline for scripts in Shell.
 ## Documentation
 
 A script is documented in the following format:  
-*(Note: Any section after Description is included only when necessary)*
+*(Note: Any section after Description is included only if necessary)*
 
     #!/usr/bin/env <language>
     # 
-    # Description
+    # File:
+    #   file name
     # 
-    # Supplementary feature
+    # Description:
+    #   description
+    # 
+    # Additional feature:
+    #   additional feature
     # 
     # Usage:
-    #   script_name usage
+    #   file_name usage
     # 
     # Options:
     #   -?     option description (all lowercase characters)
