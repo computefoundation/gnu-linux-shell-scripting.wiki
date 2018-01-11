@@ -198,8 +198,8 @@ Code is sectioned using a comment block in the following format:
 
 ##### Variables
 
-* A variable name uses abbreviated words except when it makes sense to use full words *(e.g. `currDirPath`, `windTtl`, `archvFrmt`, not `currentDirectoryPath`, `windowTitle`, `archiveFormat`)*. One should, however, always be at least 4 characters long when possible.
-* A constant variable is all uppercase letters.
+* A variable name uses abbreviated words except when it makes sense to use full words *(e.g. `currDirctryPath`, `windTitle`, `archFrmt`, not `currentDirectoryPath`, `windowTitle`, `archiveFormat`)*. All nouns should be abbrevaited to exactly 4 characters when possible and if makes sense *(e.g. `currDirctryPath` not `currDircPath`)*. If a word is a noun and 5 characters long, the full word should be used.
+* All non-noun words should preferrably be abbreivated to exactly 4 characters when possible and if makes sense but must only be abbreivated to at least 3 characters.
 
 ## Bash
 
