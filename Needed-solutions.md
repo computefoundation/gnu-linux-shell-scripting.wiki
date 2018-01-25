@@ -1,5 +1,5 @@
 
-This is a list of needed solutions for Shell.
+This is a list of needed solutions for General-purpose-computing.
 
 # Scripts
 

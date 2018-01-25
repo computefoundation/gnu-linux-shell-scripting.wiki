@@ -1,7 +1,7 @@
-Guideline for aliases and short-functions in Shell.
+Guideline for aliases and short-functions in General-purpose-computing.
 
-1. [Format](https://github.com/unixfoundation/shell/wiki/Guideline-for-aliases#format)  
-2. [Code style](https://github.com/unixfoundation/shell/wiki/Guideline-for-aliases#code-style)
+1. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-aliases#format)  
+2. [Code style](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-aliases#code-style)
 
 # Format
 
@@ -21,7 +21,7 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 
 ---
 
-*For an example, see [general-file-management.aliases](https://github.com/unixfoundation/shell/blob/master/aliases/gnulinux--output--single-value/file_management/general-file-management.aliases).*
+*For an example, see [general-file-management.aliases](https://github.com/computingfoundation/general-purpose-computing/blob/master/aliases/gnulinux--output--single-value/file_management/general-file-management.aliases).*
 
 # Code style
 

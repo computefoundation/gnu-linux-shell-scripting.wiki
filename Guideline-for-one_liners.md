@@ -1,7 +1,7 @@
-Guideline for one-liners in Shell.
+Guideline for one-liners in General-purpose-computing.
 
-1. [Format](https://github.com/unixfoundation/shell/wiki/Guideline-for-one_liners#format)  
-2. [Code style](https://github.com/unixfoundation/shell/wiki/Guideline-for-one_liners#code-style)
+1. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#format)  
+2. [Code style](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#code-style)
 
 # Format
 
@@ -25,7 +25,7 @@ one-liner
 
 ---
 
-*For an example, see [cpu-hardware-management.one-liners](https://github.com/unixfoundation/shell/blob/master/one-liners/gnulinux--output--single-value/hardware_management/cpu-hardware-management.one-liners).*
+*For an example, see [cpu-hardware-management.one-liners](https://github.com/computingfoundation/general-purpose-computing/blob/master/one-liners/gnulinux--output--single-value/hardware_management/cpu-hardware-management.one-liners).*
 
 # Code style
 
