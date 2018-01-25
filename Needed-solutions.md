@@ -1,23 +1,19 @@
 
 This is a list of needed solutions for General-purpose-computing.
 
-# Scripts
+# File management
 
-## Linux
+*Note: File management solutions do not have to support file names with spaces.*
 
-### File management
+## Movement
 
-* Move all recursively found files matching a given name to another directory. The file name must allow regex.
+* Move all recursively found files matching a name to a directory. The file name must allow regex.  
+  &emsp;Solution type: one-liner
 
-  Usage:  
-  &emsp;`ffmv <file name> <new directory>`
+# Application management
 
-*Note: These solutions do not have to support file names with spaces.*
+## Database
 
-# Functions scripts
+* Application server management functions for the WildFly application server (e.g. deploying/undeploying, listing and clearing application files)  
+  &emsp;Solution type: functions script
 
-## Applications
-
-### Databases
-
-* Application server management functions for the WildFly application server (e.g. deploying/undeploying, listing and clearing application files)
