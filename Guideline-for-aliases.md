@@ -21,7 +21,7 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 
 ---
 
-*For an example, see [general-file-management.aliases](https://github.com/computingfoundation/general-purpose-computing/blob/master/aliases/gnulinux--output--single-value/file_management/general-file-management.aliases).*
+*For an example, see [match-limited-file-finding.aliases](https://github.com/computingfoundation/general-purpose-computing/blob/master/aliases/file_management-output_only/file_finding/match-limited-file-finding.aliases).*
 
 # Code style
 

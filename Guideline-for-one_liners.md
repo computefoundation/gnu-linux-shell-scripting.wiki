@@ -25,7 +25,7 @@ one-liner
 
 ---
 
-*For an example, see [cpu-hardware-management.one-liners](https://github.com/computingfoundation/general-purpose-computing/blob/master/one-liners/gnulinux--output--single-value/hardware_management/cpu-hardware-management.one-liners).*
+*For an example, see [cpu-property-information-retrieval.one-liners](https://github.com/computingfoundation/general-purpose-computing/blob/master/one-liners/hardware_management-output_only/cpu_information/cpu-property-information-retrieval.one-liners).*
 
 # Code style
 
