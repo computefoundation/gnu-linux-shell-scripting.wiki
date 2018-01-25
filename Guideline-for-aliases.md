@@ -30,7 +30,7 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 ##### Lines and indentation
 
 * An alias is no more than one line and a maximum length of 100 characters (discluding the description).
-* A short function is no more than two lines and a maximum length of 80 characters (discluding the description) on each line. *(Note: A short-function is changed to a one-liner if it is more than 2 lines).*
+* A short function is no more than two lines and a maximum length of 80 characters (discluding the description) on each line. *(Note: A short-function is changed placed in a script or function script if it is more than 2 lines).*
 * A short-function is continued on the next line with the last space-separated word that exceeds the 80 character limit.
 * A continued line is indented 2 spaces.
 
@@ -46,4 +46,5 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 
 ---
 
-*All other code style rules are up to the contributor.*
+*All other code style rules are up to the developer.*
+

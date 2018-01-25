@@ -7,8 +7,8 @@ As one core characteristic of General-purpose-computing is reusability, each sol
 * Use a standard approach.
 * Provide documentation.
 * Do not contain deprecated or old-styled code.
-* Use portable syntax when possible *(some current solutions still have to be updated)*.
-* Include a source if exists.
+* Use portable syntax whene possible *(some current solutions still have to be updated)*.
+* Include a source if one exists.
 * Do not depend on another solution.
 
 In adherence to the principle of simplicity, all solutions also adhere to the following rules:
@@ -57,3 +57,4 @@ In adherence to the principle of simplicity, all solutions also adhere to the fo
 ##### Other
 
 * Parentheses are used when calling user-defined functions.
+

@@ -10,7 +10,7 @@ Guideline for scripts in General-purpose-computing.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small additional feature *(example: [getmobilescreentappos](https://github.com/computingfoundation/general-purpose-computing/blob/master/scripts/mobile_device_management-android/hardware_management/getmobilescreentappos)*.
+* may provide a small supplemental feature *(example: [getmobilescreentappos](https://github.com/computingfoundation/general-purpose-computing/blob/master/scripts/mobile_device_management-android/hardware_management/getmobilescreentappos)*.
 * uses a generic name.
 
 #### A comment ...
@@ -19,7 +19,7 @@ Guideline for scripts in General-purpose-computing.
 
 #### Code blocks ...
 
-* that do significantly different tasks are separated by a blank line.
+* that at the least do significantly different tasks are separated by a blank line.
 
 # Format
 
@@ -36,8 +36,8 @@ A script is documented in the following format:
     # Description:
     #   description
     # 
-    # Additional feature:
-    #   additional feature
+    # Supplemental feature:
+    #   supplemental feature
     # 
     # Usage:
     #   file_name usage
@@ -86,8 +86,8 @@ A script is documented in the following format:
     #   ...
     # 
 
-* Any documentation section not shown is included if necessary.
-* If a script provides help documentation, information in it is not duplicated in the script's documentation *(with the exception of the description)*.
+* Any other section not shown here is included if necessary.
+* If a script provides help documentation, information in it is not duplicated in the script's documentation *(with the exception of the solution name and description)*.
 
 ## Primary global statements and configuration variables
 
@@ -131,6 +131,8 @@ If a script provides help documentation, it is placed in a function right after 
 
 pintHelpMessage() {
   echo -ne "\
+File
+
 Description
 
 Usage:
@@ -166,7 +168,7 @@ Note(s):
 ... script's main code continued ...
 ```
 
-* Any other section is included if necessary.
+* Any other section not shown here is included if necessary.
 
 ## Code sections
 
@@ -198,16 +200,18 @@ Code is sectioned using a comment block in the following format:
 
 ##### Variables
 
-* A variable name uses abbreviated words except when it makes sense to use full words *(e.g. `currDirctryPath`, `windTitle`, `archFrmt`, not `currentDirectoryPath`, `windowTitle`, `archiveFormat`)*. All nouns should be abbrevaited to exactly 4 characters when possible and if makes sense *(e.g. `currDirctryPath` not `currDircPath`)*. If a word is a noun and 5 characters long, the full word should be used.
-* All non-noun words should preferrably be abbreivated to exactly 4 characters when possible and if makes sense but must only be abbreivated to at least 3 characters.
+* A variable name uses abbreviated words except when it makes sense to use full words *(e.g. `currDirPath`, `windTitle`, `archFrmt`, not `currentDirectoryPath`, `windowTitle`, `archiveFormat`)*. A noun in a variable is abbreviated to exactly 4 characters when possible and if the abbreviation makes sense *(e.g. `currDirPath` not `currDircPath`)*. A 5 character long noun in a variable is not abbrevaited.
+* A non-noun word in a variable is preferrably abbreivated to exactly 4 characters when possible and if the abbreviation makes sense but is abbreviated to only at least 3 characters.
+
+* A global variable is fully capitalized.
+* All words in a global variable are not abbreviated.
 
 ## Bash
 
 ##### Variables
 
 * A non-global variable inside a function is declared local.
-* An argument variable is called with brackets *(e.g. `${var}`, not `$var`)*.
-* A user-defined variable is called with brackets *(e.g. `${var}`, not `$var`)*.
+* An argument *(e.g. `$1` and `$2`)* and user-defined variable is called with brackets *(e.g. `${var}`, not `$var`)*.
 
 ##### Functions
 
@@ -223,4 +227,5 @@ Code is sectioned using a comment block in the following format:
 
 ---
 
-*All other code style rules are up to the contributor.*
+*All other code style rules are up to the developer.*
+

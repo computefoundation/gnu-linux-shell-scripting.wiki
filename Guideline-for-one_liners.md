@@ -21,7 +21,9 @@ one-liner
 one-liner
 ```
 
-* Any documentation section not shown is included if necessary.
+* Any other documentation section not here shown is included if necessary.
+* A documentation line is a maximum length of 120 characters.
+* A continued documentation line is indented 2 spaces.
 
 ---
 
@@ -34,9 +36,8 @@ one-liner
 ##### Lines and indentation
 
 * A one-liner must be on a single line and has no maximum length.
-* A documentation line is a maximum length of 120 characters.
-* A continued documentation line is indented 2 spaces.
 
 ##### Variables
 
 * A variable name uses acronyms whenever possible.
+
