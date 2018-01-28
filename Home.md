@@ -1,4 +1,4 @@
-Welcome to the General-purpose-computing wiki!
+Welcome to the **General-purpose-computing** wiki!
 
 Here is a list of currently [needed solutions](https://github.com/computingfoundation/general-purpose-computing/wiki/Needed-solutions).
 

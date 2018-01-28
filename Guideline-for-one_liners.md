@@ -1,4 +1,4 @@
-Guideline for one-liners in General-purpose-computing.
+Guideline for one-liners in **General-purpose-computing**.
 
 1. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#format)  
 2. [Code style](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#code-style)

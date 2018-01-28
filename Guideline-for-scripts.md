@@ -1,4 +1,4 @@
-Guideline for scripts in General-purpose-computing.
+Guideline for scripts in **General-purpose-computing**.
 
 1. [General](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-scripts#general)  
 2. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-scripts#format)  
@@ -10,7 +10,7 @@ Guideline for scripts in General-purpose-computing.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplemental feature *(example: [getmobilescreentappos](https://github.com/computingfoundation/general-purpose-computing/blob/master/scripts/mobile_device_management-android/hardware_management/getmobilescreentappos)*.
+* may provide a small supplemental feature *(example: [getmobilescreentappos](https://github.com/computingfoundation/general-purpose-computing/blob/master/scripts/mobile_device_management-android/hardware_management/getmobilescreentappos))*.
 * uses a generic name.
 
 #### A comment ...

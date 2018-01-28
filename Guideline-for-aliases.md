@@ -1,4 +1,4 @@
-Guideline for aliases and short-functions in General-purpose-computing.
+Guideline for aliases and short-functions in **General-purpose-computing**.
 
 1. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-aliases#format)  
 2. [Code style](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-aliases#code-style)

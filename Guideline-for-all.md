@@ -1,8 +1,8 @@
-Guideline for all solutions in General-purpose-computing.
+Guideline for all solutions in **General-purpose-computing**.
 
 # General
 
-As one core characteristic of General-purpose-computing is reusability, each solution adheres to the following rules:
+As one core characteristic of **General-purpose-computing** is reusability, each solution adheres to the following rules:
 
 * Use a standard approach.
 * Provide documentation.
