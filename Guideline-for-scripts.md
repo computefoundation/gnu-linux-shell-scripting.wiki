@@ -10,7 +10,7 @@ Guideline for scripts in **Gnu-linux-use**.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplemental feature *(example: [getmobilescreentappos](https://github.com/computingfoundation/gnu-linux-use/blob/master/scripts/mobile_device_management-android/hardware_management/getmobilescreentappos))*.
+* may provide a small supplemental feature *(example: [watchandroiddevscreentappos](https://github.com/computingfoundation/gnu-linux-use/blob/master/scripts/mobile_device_management-android/hardware_management/watchandroiddevscreentappos))*.
 * uses a generic name.
 
 #### A comment ...
