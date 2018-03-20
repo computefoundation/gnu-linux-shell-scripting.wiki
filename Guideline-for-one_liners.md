@@ -1,7 +1,7 @@
-Guideline for one-liners in **General-purpose-computing**.
+Guideline for one-liners in **Gnu-linux-use**.
 
-1. [Format](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#format)  
-2. [Code style](https://github.com/computingfoundation/general-purpose-computing/wiki/Guideline-for-one_liners#code-style)
+1. [Format](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-one_liners#format)  
+2. [Code style](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-one_liners#code-style)
 
 # Format
 
@@ -27,7 +27,7 @@ one-liner
 
 ---
 
-*For an example, see [cpu-property-information-retrieval.one-liners](https://github.com/computingfoundation/general-purpose-computing/blob/master/one-liners/hardware_management-output_only/cpu_information/cpu-property-information-retrieval.one-liners).*
+*For an example, see [cpu-property-information-retrieval.one-liners](https://github.com/computingfoundation/gnu-linux-use/blob/master/one-liners/hardware_management-output_only/cpu_information/cpu-property-information-retrieval.one-liners).*
 
 # Code style
 

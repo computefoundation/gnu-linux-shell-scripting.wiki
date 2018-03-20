@@ -1,5 +1,5 @@
 
-This is a list of needed or currently in progress solutions for **General-purpose-computing**.
+This is a list of needed or currently in progress solutions for **Gnu-linux-use**.
 
 # File management
 
