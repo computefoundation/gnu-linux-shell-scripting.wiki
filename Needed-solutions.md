@@ -10,9 +10,7 @@ This is a list of needed or currently in progress solutions for **Gnu-linux-use*
 * Move all recursively found files matching a name to a directory. The file name must allow regex.
 
   &emsp;Type:  
-  &emsp;&emsp;One-liner  
-  &emsp;Status:  
-  &emsp;&emsp;Expected mid-2018
+  &emsp;&emsp;One-liner
 
 # Text manipulation
 
@@ -23,9 +21,7 @@ This is a list of needed or currently in progress solutions for **Gnu-linux-use*
   &emsp;Type:  
   &emsp;&emsp;Script  
   &emsp;Usage:  
-  &emsp;&emsp;`aligntext [-r|--recursive] <length> <file_name> [start_line-end_line]`  
-  &emsp;Status:  
-  &emsp;&emsp;Expected mid-2018
+  &emsp;&emsp;`aligntext [-r|--recursive] <length> <file_name> [start_line-end_line]`
 
 # Application management
 
@@ -34,7 +30,5 @@ This is a list of needed or currently in progress solutions for **Gnu-linux-use*
 * Application server management functions for the WildFly application server (e.g. deploying/undeploying, listing and clearing application files)
 
   &emsp;Type:  
-  &emsp;&emsp;Functions script  
-  &emsp;Status:  
-  &emsp;&emsp;Expected Februrary 2018  
+  &emsp;&emsp;Functions script
 
