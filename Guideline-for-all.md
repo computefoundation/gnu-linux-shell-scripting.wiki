@@ -1,8 +1,8 @@
-Guideline for all solutions in **Gnu-linux-use**.
+Guideline for all solutions in **Gnu-linux-shell-use**.
 
 # General
 
-As one core characteristic of **Gnu-linux-use** is reusability, each solution adheres to the following rules:
+As one core characteristic of **Gnu-linux-shell-use** is reusability, each solution adheres to the following rules:
 
 * Use a standard approach.
 * Provide documentation.
@@ -15,7 +15,7 @@ In adherence to the principle of simplicity, all solutions also adhere to the fo
 
 * Do not alter any system files.
 * Output data only to  
-  ${HOME}/.computingfoundation/gnu-linux-use[--packaged-solutions]/<solution_name[-additional_part]>/.
+  ${HOME}/.computingfoundation/gnu-linux-shell-use[--packaged-solutions]/<solution_name[-additional_part]>/.
 
 # Code style
 

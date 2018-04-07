@@ -1,7 +1,7 @@
-Guideline for aliases and short-functions in **Gnu-linux-use**.
+Guideline for aliases and short-functions in **Gnu-linux-shell-use**.
 
-1. [Format](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-aliases#format)  
-2. [Code style](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-aliases#code-style)
+1. [Format](https://github.com/computingfoundation/gnu-linux-shell-use/wiki/Guideline-for-aliases#format)  
+2. [Code style](https://github.com/computingfoundation/gnu-linux-shell-use/wiki/Guideline-for-aliases#code-style)
 
 # Format
 
@@ -21,7 +21,7 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 
 ---
 
-*For an example, see [name-matching-file-finding.aliases](https://github.com/computingfoundation/gnu-linux-use/blob/master/aliases/file_management-output_only/file_finding/name-matching-file-finding.aliases).*
+*For an example, see [name-matching-file-finding.aliases](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/aliases/file_management-output_only/file_finding/name-matching-file-finding.aliases).*
 
 # Code style
 

@@ -1,8 +1,8 @@
-Guideline for scripts in **Gnu-linux-use**.
+Guideline for scripts in **Gnu-linux-shell-use**.
 
-1. [General](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-scripts#general)  
-2. [Format](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-scripts#format)  
-3. [Code style](https://github.com/computingfoundation/gnu-linux-use/wiki/Guideline-for-scripts#code-style)
+1. [General](https://github.com/computingfoundation/gnu-linux-shell-use/wiki/Guideline-for-scripts#general)  
+2. [Format](https://github.com/computingfoundation/gnu-linux-shell-use/wiki/Guideline-for-scripts#format)  
+3. [Code style](https://github.com/computingfoundation/gnu-linux-shell-use/wiki/Guideline-for-scripts#code-style)
 
 # General
 
@@ -10,7 +10,7 @@ Guideline for scripts in **Gnu-linux-use**.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplemental feature *(example: [watchandroiddevscreentappos](https://github.com/computingfoundation/gnu-linux-use/blob/master/scripts/mobile_device_management-android/hardware_management/watchandroiddevscreentappos))*.
+* may provide a small supplemental feature *(example: [watchandroiddevscreentappos](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/scripts/mobile_device_management-android/hardware_management/watchandroiddevscreentappos))*.
 * uses a generic name.
 
 #### A comment ...
@@ -186,7 +186,7 @@ Code is sectioned using a comment block in the following format:
 
 ---
 
-*For examples, see [execinnewterm](https://github.com/computingfoundation/gnu-linux-use/blob/master/scripts/shell_management-modules/external/execinnewterm) and [findfileforcmd](https://github.com/computingfoundation/gnu-linux-use/blob/master/scripts/file_management-modules/retrieval/findfileforcmd).*
+*For examples, see [execinnewterm](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/scripts/shell_management-modules/external/execinnewterm) and [findfileforcmd](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/scripts/file_management-modules/retrieval/findfileforcmd).*
 
 # Code style
 

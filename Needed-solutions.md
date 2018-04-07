@@ -1,5 +1,5 @@
 
-This is a list of needed or currently in progress solutions for **Gnu-linux-use**.
+This is a list of needed or currently in progress solutions for **Gnu-linux-shell-use**.
 
 # File management
 
