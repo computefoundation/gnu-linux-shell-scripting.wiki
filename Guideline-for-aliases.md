@@ -17,7 +17,7 @@ sf2Name() { sf2 line 1 start...                              ...sf2 line 1 end \
 ```
 
 * The comment specifier ("#") starts on column 82 or one space after an alias longer than 80 characters.
-* A description is all lowercase letters with the exception of names and acronymns.
+* All descriptions are all lowercase with the exception of names and acronymns.
 
 ---
 

@@ -21,9 +21,9 @@ one-liner
 one-liner
 ```
 
-* Any other documentation section not here shown is included if necessary.
-* A documentation line is a maximum length of 120 characters.
-* A continued documentation line is indented 2 spaces.
+* Any other document section can be included if necessary.
+* A document line is a maximum length of 120 characters.
+* A continued document line is indented 2 spaces.
 
 ---
 

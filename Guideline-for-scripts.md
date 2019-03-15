@@ -10,16 +10,8 @@ Guideline for scripts in **Gnu-linux-shell-use**.
 
 * is commented.
 * fully complies with the don't repeat yourself (DRY) principle.
-* may provide a small supplemental feature *(example: [watchandroiddevscreentappos](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/scripts/mobile_device_management-android/hardware_management/watchandroiddevscreentappos))*.
+* may provide up to one small supplemental feature *(example: [watchandroiddevscreentappos](https://github.com/computingfoundation/gnu-linux-shell-use/blob/master/scripts/mobile_device_management-android/hardware_management/watchandroiddevscreentappos))*.
 * uses a generic name.
-
-#### A comment ...
-
-* states the reason a piece of code exists rather than what it does *(with exceptions)*.
-
-#### Code blocks ...
-
-* that at the least do significantly different tasks are separated by a blank line.
 
 # Format
 
